@@ -1,1 +1,1 @@
-Footer
+Good things take time. You can only fail if you give up.
